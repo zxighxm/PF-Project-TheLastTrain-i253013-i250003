@@ -31,40 +31,40 @@ const char* getRoomName(int floor, int room) {
         case 1:
             switch (room) {
                 case 1: return "Entrance Lobby";
-                case 2: return "Security Desk";
-                case 3: return "Ground Lift 1 Hall";
-                case 4: return "Supply Storage";
+                case 2: return "Reception";
+                case 3: return "Waiting Area";
+                case 4: return "Utility Room";
                 default: return "Unknown";
             }
         case 2:
             switch (room) {
-                case 1: return "Floor 2 Stairwell";
-                case 2: return "West Corridor";
-                case 3: return "Upper Lift 1 Hall";
-                case 4: return "Floor 2 Lift 2 Bay";
+                case 1: return "Lounge";
+                case 2: return "Archive";
+                case 3: return "Lab";
+                case 4: return "Meeting Room";
                 default: return "Unknown";
             }
         case 3:
             switch (room) {
-                case 1: return "Floor 3 Stairwell";
+                case 1: return "Stairwell Annex";
                 case 2: return "Security Vestibule";
-                case 3: return "East Gallery";
+                case 3: return "Animal Room";
                 case 4: return "Control Room";
                 default: return "Unknown";
             }
         case 4:
             switch (room) {
-                case 1: return "Floor 4 Stairwell";
-                case 2: return "Medical Bay";
+                case 1: return "First Aid Station";
+                case 2: return "Medical Room";
                 case 3: return "Maintenance Corridor";
-                case 4: return "Floor 4 Lift 2 Bay";
+                case 4: return "Office";
                 default: return "Unknown";
             }
         case 5:
             switch (room) {
                 case 1: return "Security Room";
                 case 2: return "Train Boarding Platform";
-                case 3: return "Platform Waiting Hall";
+                case 3: return "Storage Room";
                 case 4: return "Observation Deck";
                 default: return "Unknown";
             }
