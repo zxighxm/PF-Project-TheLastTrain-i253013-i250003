@@ -1,0 +1,25 @@
+================================================
+         THE LAST TRAIN - RUN SUMMARY           
+================================================
+OUTCOME        : INCOMPLETE / DEFEAT
+FINAL SCORE    : 220 / 520
+ENERGY LEFT    : 64 / 100
+TIME LEFT      : 0 / 50
+MILESTONES DONE: 12 / 15
+------------------------------------------------
+1. [X] Master Key (<) collected in F1-R2 (+10)
+2. [X] Clue Digit 4 logged in F3-R2 (+10)
+3. [X] Clue Digit 2 logged in F4-R3 (+10)
+4. [X] Clue Digit 7 logged in F5-R1 (+10)
+5. [X] Security Cabinet unlocked with 427 (+30)
+6. [X] Train Key (^) obtained from cabinet (+10)
+7. [X] Fuse (*) picked up in F3-R2
+8. [X] Fuse installed in Control Panel at F3-R4 (+20)
+9. [X] Lift Pass (() collected in F3-R4 (+20)
+10. [X] Lift 2 restored to full operation
+11. [X] Injured Passenger (!) rescued in F4-R1 (+100)
+12. [X] Cat Carrier (@) picked up in F5-R3
+13. [ ] Stranded Cat (~) secured in F3-R3 (+100)
+14. [ ] Train prepared and boarded at F5-R2 (+100)
+15. [ ] Mission Victory Bonus awarded (+100)
+================================================
